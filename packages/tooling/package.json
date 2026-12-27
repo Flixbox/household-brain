@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "license": "Unlicense",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "bin": {
     "check-action-age": "./src/check-action-age.ts",
     "check-no-emulator-wiring": "./src/check-no-emulator-wiring.ts",

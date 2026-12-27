@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "license": "Unlicense",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "bin": {
     "agent-queue": "./src/agent-queue.ts",
     "agent-usage": "./src/agent-usage.ts",

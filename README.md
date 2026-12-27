@@ -160,7 +160,7 @@ The Firebase project is a Google Cloud project; everything below happens in it.
 - Existing `claude-usage` wrappers continue to read Claude regardless of the calling agent. They
   keep their output and cache compatible; new agent instructions should use `agent-usage`.
 
-Licence: Unlicense.
+Licence: [PolyForm Noncommercial License 1.0.0](LICENSE).
 
 ### Project watcher in Codex
 
